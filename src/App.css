@@ -1,0 +1,24 @@
+.dark{
+
+background-color: black;
+color:white;
+padding:20px;
+min-height:100vh ;
+
+}
+
+.light{
+
+background-color: ghostwhite;
+color:black;
+padding:20px ;
+min-height: 100vh;
+
+}
+
+input,button{
+
+padding:8px;
+margin:4px;
+
+}
